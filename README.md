@@ -3,7 +3,7 @@
 > **Cas d'étude pédagogique** réalisé dans le cadre de la formation *Python pour l'analyse des données* (sup2tech).
 > MarchéPlus est une enseigne **fictive** et les données sont **simulées**.
 
-![Tableau de bord](images\Tableau de bord.png")
+![Tableau de bord](images/Tableau de bord.png")
 
 ## 🎯 Le problème
 
@@ -67,7 +67,7 @@ Le directeur commercial voulait savoir : **est-ce vrai, pourquoi, combien ça co
 
 Casablanca a aussi un fort volume de clients. Risque-t-il de connaître le même décrochage que Rabat, ou sa tension est-elle déjà proche d'un point de bascule le week-end ?
 
-![Question personnelle](images\Question_personnelle.png)
+![Question personnelle](images/Question_personnelle.png)
 
 ## 🛠️ Outils
 
