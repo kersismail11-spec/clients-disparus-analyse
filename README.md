@@ -67,7 +67,7 @@ Le directeur commercial voulait savoir : **est-ce vrai, pourquoi, combien ça co
 
 Casablanca a aussi un fort volume de clients. Risque-t-il de connaître le même décrochage que Rabat, ou sa tension est-elle déjà proche d'un point de bascule le week-end ?
 
-![Question personnelle](images/Question_personnelle.png)
+images/Question personnelle.png
 
 ## 🛠️ Outils
 
