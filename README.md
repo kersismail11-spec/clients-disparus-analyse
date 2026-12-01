@@ -3,7 +3,7 @@
 > **Cas d'étude pédagogique** réalisé dans le cadre de la formation *Python pour l'analyse des données* (sup2tech).
 > MarchéPlus est une enseigne **fictive** et les données sont **simulées**.
 
-![Tableau de bord](images/Tableau de bord.png")
+clients-disparus-analyse/images/Question personnelle.png
 
 ## 🎯 Le problème
 
